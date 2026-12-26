@@ -21,15 +21,15 @@ Cybersecurity student focused on **Web Penetration Testing**. Hands-on experienc
 - Brute-Force & Enumeration — username enumeration, timing attacks, rate-limit bypass
 
 **Tools**
-- Burp Suite (Repeater, Intruder, Turbo Intruder)
-- sqlmap (WAF bypass via tamper scripts, blind/time-based extraction)
-- ffuf, Nmap, Gobuster
-- Python (requests, BeautifulSoup) — custom exploit scripts
+- 🛡️ Burp Suite (Repeater, Intruder, Turbo Intruder)
+- 💉 sqlmap (WAF bypass via tamper scripts, blind/time-based extraction)
+- 🕸️ ffuf, Nmap, Gobuster
+- 🐍 Python (requests, BeautifulSoup) — custom exploit scripts
 
 **Platforms**
-- PortSwigger Web Security Academy
-- Hack The Box
-- VulnHub
+- 🎯 PortSwigger Web Security Academy
+- 📦 Hack The Box
+- 🧙 OverTheWire (Bandit)
 
 ---
 
