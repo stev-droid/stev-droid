@@ -52,4 +52,4 @@ Cybersecurity student focused on **Web Penetration Testing**. Hands-on experienc
 
 ## Contact
 
-- LinkedIn: [ersultan-sherkulov](https://www.linkedin.com/in/ersultan-sherkulov-3a54362a0/)
+- 📧 Email: [yersultan_sherkulov@proton.me](mailto:yersultan_sherkulov@proton.me)
